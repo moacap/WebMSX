@@ -6,7 +6,11 @@
     "grunt": "",
     "grunt-contrib-clean": "",
     "grunt-contrib-concat": "",
+    "grunt-contrib-copy": "",
     "grunt-contrib-uglify": "2.3.0",
-    "grunt-contrib-copy": ""
+    "serve": "^14.2.6"
+  },
+  "dependencies": {
+    "playwright": "^1.61.1"
   }
 }
